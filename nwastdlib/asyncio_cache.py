@@ -207,7 +207,7 @@ def cached_result(
     That adds another layer of security to prevent malicious code from being executed when trying yo unpickle
     data that an attacker may have tampered with in Redis.
 
-    When the result can be serialized to JSON, and you're using a fast JSON library, like `orjson` you should
+    When the result can be serialized to JSON, and you're using a fast JSON library, like `meteorjson` you should
     provide your own serializer. In that case you can also disable the hmac signing by providing `secret=None`.
 
     Note: Serialization errors will raise an Exception but deserialization will fail silently with only a logged error.
